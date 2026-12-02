@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import "./App.css";
 
 const logo = "/logo.webp";
+const API_URL = process.env.REACT_APP_API_URL || "https://dmc-finder-backend.onrender.com";
 
 function App() {
   const [roll, setRoll] = useState("1230107024"); // ⭐ pre-filled example inside input
@@ -10,8 +11,6 @@ function App() {
   const [error, setError] = useState("");
 
   const [visits, setVisits] = useState(3000); // default until fetch loads
-
-  const API_URL = process.env.REACT_APP_API_URL || "https://dmc-finder-backend.onrender.com";
 
   // Load visitor count
   useEffect(() => {
